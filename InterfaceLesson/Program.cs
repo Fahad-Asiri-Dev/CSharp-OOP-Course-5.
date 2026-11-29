@@ -11,7 +11,10 @@
             employee.Introduce();
             employee.SayGoodbye();
             employee.Print();
-            employee.SendEmail();
+            employee.CallPhone();
+            employee.SendEmail("hi", "Body");
+            employee.SendSMS("hi", "Body");
+            employee.SendFax("hi", "Body");
 
         }
     }
