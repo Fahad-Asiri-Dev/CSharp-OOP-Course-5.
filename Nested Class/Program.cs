@@ -9,13 +9,11 @@
     {
         static void Main(string[] args)
         {
-            OuterClass outer1 = new OuterClass(42);
+            clsA ObjA = new clsA();
 
-            OuterClass.InnerClass inner1 = new OuterClass.InnerClass(100);
+            ObjA.Method1();
+            ObjA.Method2();
 
-            outer1.OuterMethod();
-            inner1.InnerMethod();
-            inner1.AccessOuterVariable(outer1);
 
 
         }
